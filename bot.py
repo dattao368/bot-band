@@ -41,8 +41,8 @@ THOI_TIET = [
 # =========================
 # ROLE PING (thay ID role của bạn)
 # =========================
-ROLE_NONG_SAN_ID = 123456789012345678
-ROLE_THOI_TIET_ID = 123456789012345678
+ROLE_NONG_SAN_ID = 1466867425159938151
+ROLE_THOI_TIET_ID = 1466867425159938151
 
 # =========================
 # EMOJI (bạn tự thay ID emoji Discord)
